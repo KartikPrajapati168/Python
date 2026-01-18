@@ -51,4 +51,4 @@ python/
 ├── practice_programs/
 │
 └── README.md
-all projects related to project
+all projects related to python
